@@ -20,6 +20,8 @@
 *'''Persistence'''
 **[[ Persistence Readme | Readme ]]
 **[[ Persistence State Hash Protocol | State Hash Protocol ]]
+*'''Logger'''
+**[[ Logger Readme | Readme ]]
 *'''Shared'''
 **'''Modules'''
 ***[[ Modules Readme | Readme ]]
