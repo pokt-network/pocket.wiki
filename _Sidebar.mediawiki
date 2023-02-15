@@ -49,11 +49,14 @@
 **'''Dependencies'''
 ***[[ Dependencies Readme | Readme ]]
 *'''Devlog'''
+**[[ Devlog Agenda | Agenda ]]
 **[[ Devlog Template | Template ]]
+**[[ Devlog 2023 02 07 | 2023 02 07 ]]
 **[[ Devlog 2023 01 24 | 2023 01 24 ]]
 *'''Guides'''
 **'''Demos'''
-***[[ Demos Iteration Three End To End | Iteration Three End To End ]]
+***[[ Demos Iteration 9 K8S Localnet And Logging | Iteration 9 K8S Localnet And Logging ]]
+***[[ Demos Iteration 3 End To End Tx Poc | Iteration 3 End To End Tx Poc ]]
 *'''Guides'''
 **'''Development'''
 ***[[ Development Profiling | Profiling ]]
