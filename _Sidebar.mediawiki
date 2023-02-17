@@ -6,6 +6,7 @@
 *'''Changelog'''
 **[[ Changelog Build | Build ]]
 **[[ Changelog Runtime | Runtime ]]
+**[[ Changelog State Machine | State Machine ]]
 **[[ Changelog Persistence | Persistence ]]
 **[[ Changelog Logger | Logger ]]
 **[[ Changelog Shared | Shared ]]
@@ -19,6 +20,8 @@
 **[[ Runtime Readme | Readme ]]
 *''''''
 **[[  Github Wiki | Github Wiki ]]
+*'''State_Machine'''
+**[[ State_Machine Readme | Readme ]]
 *'''Persistence'''
 **'''Indexer'''
 ***[[ Indexer Readme | Readme ]]
