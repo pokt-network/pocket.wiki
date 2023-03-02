@@ -19,6 +19,7 @@
 **[[ Changelog Runtime | Runtime ]]
 **[[ Changelog P2P | P2P ]]
 **[[ Changelog Utility | Utility ]]
+**[[ Changelog Libp2P | Libp2P ]]
 **[[ Changelog Logger | Logger ]]
 *'''Shared'''
 **'''Crypto'''
