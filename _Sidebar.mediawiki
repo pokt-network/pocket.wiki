@@ -1,53 +1,21 @@
 '''Contents'''
 *'''[[ Home | Home ]]'''
-*'''Shared'''
-**[[ Shared Readme | Readme ]]
-**[[ Shared Flows Readme | Flows Readme ]]
-**[[ Shared State Hash Protocol | State Hash Protocol ]]
-*'''Shared'''
-**'''Modules'''
-***[[ Modules Readme | Readme ]]
-*'''Changelog'''
-**[[ Changelog Shared Modules | Shared Modules ]]
-**[[ Changelog Shared | Shared ]]
-**[[ Changelog Persistence | Persistence ]]
-**[[ Changelog Consensus | Consensus ]]
-**[[ Changelog State Machine | State Machine ]]
-**[[ Changelog Build | Build ]]
-**[[ Changelog Telemetry | Telemetry ]]
-**[[ Changelog Rpc | Rpc ]]
-**[[ Changelog Runtime | Runtime ]]
-**[[ Changelog P2P | P2P ]]
-**[[ Changelog Utility | Utility ]]
-**[[ Changelog Libp2P | Libp2P ]]
-**[[ Changelog Logger | Logger ]]
-*'''Shared'''
-**'''Crypto'''
-***[[ Crypto Readme | Readme ]]
-*'''Persistence'''
-**[[ Persistence Readme | Readme ]]
-**[[ Persistence State Hash Protocol | State Hash Protocol ]]
-*'''Persistence'''
-**'''Indexer'''
-***[[ Indexer Readme | Readme ]]
-*'''Consensus'''
-**[[ Consensus State Sync Protocol | State Sync Protocol ]]
-*'''Devlog'''
-**[[ Devlog 2023 02 07 | 2023 02 07 ]]
-**[[ Devlog Template | Template ]]
-**[[ Devlog 2023 01 24 | 2023 01 24 ]]
-**[[ Devlog Agenda | Agenda ]]
 *'''Guides'''
 **'''Contributing'''
 ***[[ Contributing Readme | Readme ]]
-*'''Guides'''
-**'''Releases'''
-***[[ Releases Readme | Readme ]]
+*'''Devlog'''
+**[[ Devlog Template | Template ]]
+**[[ Devlog 2023 01 24 | 2023 01 24 ]]
+**[[ Devlog 2023 02 07 | 2023 02 07 ]]
+**[[ Devlog Agenda | Agenda ]]
 *'''Guides'''
 **'''Development'''
+***[[ Development Profiling | Profiling ]]
 ***[[ Development Readme | Readme ]]
 ***[[ Development Faq | Faq ]]
-***[[ Development Profiling | Profiling ]]
+*'''Guides'''
+**'''Learning'''
+***[[ Learning Readme | Readme ]]
 *'''Guides'''
 **'''Dependencies'''
 ***[[ Dependencies Readme | Readme ]]
@@ -59,27 +27,59 @@
 ***[[ Demos Iteration 3 End To End Tx Poc | Iteration 3 End To End Tx Poc ]]
 ***[[ Demos Iteration 9 K8S Localnet And Logging | Iteration 9 K8S Localnet And Logging ]]
 *'''Guides'''
-**'''Learning'''
-***[[ Learning Readme | Readme ]]
+**'''Releases'''
+***[[ Releases Readme | Readme ]]
+*'''Logger'''
+**[[ Logger Readme | Readme ]]
+*'''Changelog'''
+**[[ Changelog Logger | Logger ]]
+**[[ Changelog Telemetry | Telemetry ]]
+**[[ Changelog Persistence | Persistence ]]
+**[[ Changelog Runtime | Runtime ]]
+**[[ Changelog P2P | P2P ]]
+**[[ Changelog Rpc | Rpc ]]
+**[[ Changelog Utility | Utility ]]
+**[[ Changelog Libp2P | Libp2P ]]
+**[[ Changelog Consensus | Consensus ]]
+**[[ Changelog State Machine | State Machine ]]
+**[[ Changelog Build | Build ]]
+**[[ Changelog Shared Modules | Shared Modules ]]
+**[[ Changelog Shared | Shared ]]
+*'''Guides'''
+**'''Telemetry'''
+***[[ Telemetry Readme | Readme ]]
+*'''Persistence'''
+**[[ Persistence Readme | Readme ]]
+**[[ Persistence State Hash Protocol | State Hash Protocol ]]
+*'''Persistence'''
+**'''Indexer'''
+***[[ Indexer Readme | Readme ]]
+*'''Runtime'''
+**[[ Runtime Readme | Readme ]]
+*'''P2P'''
+**[[ P2P Readme | Readme ]]
+*'''Rpc'''
+**[[ Rpc Readme | Readme ]]
+*'''Utility'''
+**[[ Utility Session Protocol | Session Protocol ]]
+**[[ Utility Readme | Readme ]]
+**[[ Utility Relay Protocol | Relay Protocol ]]
+*''''''
+**[[  Github Wiki | Github Wiki ]]
+*'''Consensus'''
+**[[ Consensus State Sync Protocol | State Sync Protocol ]]
 *'''State_Machine'''
 **[[ State_Machine Readme | Readme ]]
 *'''Build'''
 **'''Config'''
 ***[[ Config Readme | Readme ]]
-*''''''
-**[[  Github Wiki | Github Wiki ]]
-*'''Guides'''
-**'''Telemetry'''
-***[[ Telemetry Readme | Readme ]]
-*'''Rpc'''
-**[[ Rpc Readme | Readme ]]
-*'''Runtime'''
-**[[ Runtime Readme | Readme ]]
-*'''P2P'''
-**[[ P2P Readme | Readme ]]
-*'''Utility'''
-**[[ Utility Readme | Readme ]]
-**[[ Utility Session Protocol | Session Protocol ]]
-**[[ Utility Relay Protocol | Relay Protocol ]]
-*'''Logger'''
-**[[ Logger Readme | Readme ]]
+*'''Shared'''
+**'''Modules'''
+***[[ Modules Readme | Readme ]]
+*'''Shared'''
+**[[ Shared Flows Readme | Flows Readme ]]
+**[[ Shared State Hash Protocol | State Hash Protocol ]]
+**[[ Shared Readme | Readme ]]
+*'''Shared'''
+**'''Crypto'''
+***[[ Crypto Readme | Readme ]]
