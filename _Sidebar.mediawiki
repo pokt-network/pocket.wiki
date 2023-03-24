@@ -1,85 +1,87 @@
 '''Contents'''
 *'''[[ Home | Home ]]'''
-*'''Guides'''
-**'''Contributing'''
-***[[ Contributing Readme | Readme ]]
-*'''Devlog'''
-**[[ Devlog Template | Template ]]
-**[[ Devlog 2023 01 24 | 2023 01 24 ]]
-**[[ Devlog 2023 02 07 | 2023 02 07 ]]
-**[[ Devlog Agenda | Agenda ]]
-*'''Guides'''
-**'''Development'''
-***[[ Development Profiling | Profiling ]]
-***[[ Development Readme | Readme ]]
-***[[ Development Faq | Faq ]]
-*'''Guides'''
-**'''Learning'''
-***[[ Learning Readme | Readme ]]
-*'''Guides'''
-**'''Dependencies'''
-***[[ Dependencies Readme | Readme ]]
-*'''Guides'''
-**'''Roadmap'''
-***[[ Roadmap Readme | Readme ]]
-*'''Guides'''
-**'''Demos'''
-***[[ Demos Iteration 3 End To End Tx Poc | Iteration 3 End To End Tx Poc ]]
-***[[ Demos Iteration 9 K8S Localnet And Logging | Iteration 9 K8S Localnet And Logging ]]
-*'''Guides'''
-**'''Releases'''
-***[[ Releases Readme | Readme ]]
-*'''Logger'''
-**[[ Logger Readme | Readme ]]
-*'''Changelog'''
-**[[ Changelog Logger | Logger ]]
-**[[ Changelog Telemetry | Telemetry ]]
-**[[ Changelog Persistence | Persistence ]]
-**[[ Changelog Runtime | Runtime ]]
-**[[ Changelog P2P | P2P ]]
-**[[ Changelog Rpc | Rpc ]]
-**[[ Changelog Utility | Utility ]]
-**[[ Changelog Libp2P | Libp2P ]]
-**[[ Changelog Consensus | Consensus ]]
-**[[ Changelog State Machine | State Machine ]]
-**[[ Changelog Build | Build ]]
-**[[ Changelog Shared Modules | Shared Modules ]]
-**[[ Changelog Shared | Shared ]]
-*'''Guides'''
-**'''Telemetry'''
-***[[ Telemetry Readme | Readme ]]
-*'''Persistence'''
-**[[ Persistence Readme | Readme ]]
-**[[ Persistence State Hash Protocol | State Hash Protocol ]]
 *'''Persistence'''
 **'''Indexer'''
 ***[[ Indexer Readme | Readme ]]
-*'''Runtime'''
-**[[ Runtime Readme | Readme ]]
-*'''P2P'''
-**[[ P2P Readme | Readme ]]
+*'''Changelog'''
+**[[ Changelog Persistence | Persistence ]]
+**[[ Changelog Rpc | Rpc ]]
+**[[ Changelog State Machine | State Machine ]]
+**[[ Changelog Build | Build ]]
+**[[ Changelog Shared | Shared ]]
+**[[ Changelog Shared Modules | Shared Modules ]]
+**[[ Changelog Utility | Utility ]]
+**[[ Changelog Telemetry | Telemetry ]]
+**[[ Changelog P2P | P2P ]]
+**[[ Changelog Runtime | Runtime ]]
+**[[ Changelog Logger | Logger ]]
+**[[ Changelog Libp2P | Libp2P ]]
+**[[ Changelog Consensus | Consensus ]]
+*'''Persistence'''
+**[[ Persistence Readme | Readme ]]
+**[[ Persistence State Hash Protocol | State Hash Protocol ]]
 *'''Rpc'''
 **[[ Rpc Readme | Readme ]]
-*'''Utility'''
-**[[ Utility Session Protocol | Session Protocol ]]
-**[[ Utility Readme | Readme ]]
-**[[ Utility Relay Protocol | Relay Protocol ]]
-*''''''
-**[[  Github Wiki | Github Wiki ]]
-*'''Consensus'''
-**[[ Consensus State Sync Protocol | State Sync Protocol ]]
 *'''State_Machine'''
 **[[ State_Machine Readme | Readme ]]
 *'''Build'''
 **'''Config'''
 ***[[ Config Readme | Readme ]]
 *'''Shared'''
-**'''Modules'''
-***[[ Modules Readme | Readme ]]
-*'''Shared'''
-**[[ Shared Flows Readme | Flows Readme ]]
-**[[ Shared State Hash Protocol | State Hash Protocol ]]
-**[[ Shared Readme | Readme ]]
-*'''Shared'''
 **'''Crypto'''
 ***[[ Crypto Readme | Readme ]]
+*'''Shared'''
+**[[ Shared Readme | Readme ]]
+**[[ Shared State Hash Protocol | State Hash Protocol ]]
+**[[ Shared Flows Readme | Flows Readme ]]
+*'''Shared'''
+**'''Modules'''
+***[[ Modules Readme | Readme ]]
+*''''''
+**[[  Github Wiki | Github Wiki ]]
+*'''Utility'''
+**[[ Utility Session Protocol | Session Protocol ]]
+**[[ Utility Readme | Readme ]]
+**[[ Utility Relay Protocol | Relay Protocol ]]
+*'''Guides'''
+**'''Telemetry'''
+***[[ Telemetry Readme | Readme ]]
+*'''P2P'''
+**[[ P2P Readme | Readme ]]
+*'''Guides'''
+**'''Dependencies'''
+***[[ Dependencies Readme | Readme ]]
+*'''Guides'''
+**'''Releases'''
+***[[ Releases Readme | Readme ]]
+*'''Guides'''
+**'''Demos'''
+***[[ Demos Iteration 9 K8S Localnet And Logging | Iteration 9 K8S Localnet And Logging ]]
+***[[ Demos Iteration 3 End To End Tx Poc | Iteration 3 End To End Tx Poc ]]
+*'''Devlog'''
+**[[ Devlog Agenda | Agenda ]]
+**[[ Devlog 4 | 4 ]]
+**[[ Devlog 3 | 3 ]]
+**[[ Devlog Template | Template ]]
+**[[ Devlog 2023 02 07 | 2023 02 07 ]]
+**[[ Devlog 2023 01 24 | 2023 01 24 ]]
+*'''Guides'''
+**'''Contributing'''
+***[[ Contributing Readme | Readme ]]
+*'''Guides'''
+**'''Learning'''
+***[[ Learning Readme | Readme ]]
+*'''Guides'''
+**'''Development'''
+***[[ Development Profiling | Profiling ]]
+***[[ Development Readme | Readme ]]
+***[[ Development Faq | Faq ]]
+*'''Guides'''
+**'''Roadmap'''
+***[[ Roadmap Readme | Readme ]]
+*'''Runtime'''
+**[[ Runtime Readme | Readme ]]
+*'''Logger'''
+**[[ Logger Readme | Readme ]]
+*'''Consensus'''
+**[[ Consensus State Sync Protocol | State Sync Protocol ]]
