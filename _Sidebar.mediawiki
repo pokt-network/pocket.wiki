@@ -1,73 +1,48 @@
 '''Contents'''
 *'''[[ Home | Home ]]'''
-*'''Persistence'''
-**'''Indexer'''
-***[[ Indexer Readme | Readme ]]
-*'''Changelog'''
-**[[ Changelog Persistence | Persistence ]]
-**[[ Changelog Rpc | Rpc ]]
-**[[ Changelog State Machine | State Machine ]]
-**[[ Changelog Build | Build ]]
-**[[ Changelog Shared | Shared ]]
-**[[ Changelog Shared Modules | Shared Modules ]]
-**[[ Changelog Utility | Utility ]]
-**[[ Changelog Telemetry | Telemetry ]]
-**[[ Changelog P2P | P2P ]]
-**[[ Changelog Runtime | Runtime ]]
-**[[ Changelog Logger | Logger ]]
-**[[ Changelog Libp2P | Libp2P ]]
-**[[ Changelog Consensus | Consensus ]]
-*'''Persistence'''
-**[[ Persistence Readme | Readme ]]
-**[[ Persistence State Hash Protocol | State Hash Protocol ]]
-*'''Rpc'''
-**[[ Rpc Readme | Readme ]]
 *'''State_Machine'''
 **[[ State_Machine Readme | Readme ]]
-*'''Build'''
-**'''Config'''
-***[[ Config Readme | Readme ]]
+*'''Changelog'''
+**[[ Changelog State Machine | State Machine ]]
+**[[ Changelog Consensus | Consensus ]]
+**[[ Changelog Shared | Shared ]]
+**[[ Changelog Shared Modules | Shared Modules ]]
+**[[ Changelog Build | Build ]]
+**[[ Changelog Rpc | Rpc ]]
+**[[ Changelog P2P | P2P ]]
+**[[ Changelog Libp2P | Libp2P ]]
+**[[ Changelog Runtime | Runtime ]]
+**[[ Changelog Utility | Utility ]]
+**[[ Changelog Persistence | Persistence ]]
+**[[ Changelog Charts | Charts ]]
+**[[ Changelog Telemetry | Telemetry ]]
+**[[ Changelog E2E | E2E ]]
+**[[ Changelog Logger | Logger ]]
+*'''Consensus'''
+**[[ Consensus State Sync Protocol | State Sync Protocol ]]
+*'''Shared'''
+**[[ Shared Readme | Readme ]]
+**[[ Shared Flows Readme | Flows Readme ]]
+**[[ Shared State Hash Protocol | State Hash Protocol ]]
 *'''Shared'''
 **'''Crypto'''
 ***[[ Crypto Readme | Readme ]]
 *'''Shared'''
-**[[ Shared Readme | Readme ]]
-**[[ Shared State Hash Protocol | State Hash Protocol ]]
-**[[ Shared Flows Readme | Flows Readme ]]
-*'''Shared'''
 **'''Modules'''
 ***[[ Modules Readme | Readme ]]
-*'''Utility'''
-**[[ Utility Session Protocol | Session Protocol ]]
-**[[ Utility Readme | Readme ]]
-**[[ Utility Relay Protocol | Relay Protocol ]]
-*'''Guides'''
-**'''Telemetry'''
-***[[ Telemetry Readme | Readme ]]
+*'''Build'''
+**'''Config'''
+***[[ Config Readme | Readme ]]
+*'''Rpc'''
+**[[ Rpc Readme | Readme ]]
 *'''P2P'''
 **[[ P2P Readme | Readme ]]
-*'''Guides'''
-**'''Dependencies'''
-***[[ Dependencies Readme | Readme ]]
-*'''Guides'''
-**'''Releases'''
-***[[ Releases Readme | Readme ]]
-*'''Guides'''
-**'''Demos'''
-***[[ Demos Iteration 9 K8S Localnet And Logging | Iteration 9 K8S Localnet And Logging ]]
-***[[ Demos Iteration 3 End To End Tx Poc | Iteration 3 End To End Tx Poc ]]
-*'''Devlog'''
-**[[ Devlog Agenda | Agenda ]]
-**[[ Devlog 2023 03 09 | 2023 03 09 ]]
-**[[ Devlog 2023 02 21 | 2023 02 21 ]]
-**[[ Devlog 2023 02 07 | 2023 02 07 ]]
-**[[ Devlog 2023 01 24 | 2023 01 24 ]]
-*'''Guides'''
-**'''Contributing'''
-***[[ Contributing Readme | Readme ]]
-*'''Guides'''
-**'''Learning'''
-***[[ Learning Readme | Readme ]]
+*'''Runtime'''
+**[[ Runtime Readme | Readme ]]
+*'''Utility'''
+**[[ Utility Session Protocol | Session Protocol ]]
+**[[ Utility Relay Protocol | Relay Protocol ]]
+**[[ Utility Readme | Readme ]]
 *'''Guides'''
 **'''Development'''
 ***[[ Development Profiling | Profiling ]]
@@ -76,9 +51,38 @@
 *'''Guides'''
 **'''Roadmap'''
 ***[[ Roadmap Readme | Readme ]]
-*'''Runtime'''
-**[[ Runtime Readme | Readme ]]
+*'''Guides'''
+**'''Dependencies'''
+***[[ Dependencies Readme | Readme ]]
+*'''Devlog'''
+**[[ Devlog Agenda | Agenda ]]
+**[[ Devlog 2023 02 07 | 2023 02 07 ]]
+**[[ Devlog 2023 02 21 | 2023 02 21 ]]
+**[[ Devlog 2023 01 24 | 2023 01 24 ]]
+**[[ Devlog 2023 03 21 | 2023 03 21 ]]
+**[[ Devlog 2023 03 09 | 2023 03 09 ]]
+*'''Guides'''
+**'''Learning'''
+***[[ Learning Readme | Readme ]]
+*'''Guides'''
+**'''Contributing'''
+***[[ Contributing Readme | Readme ]]
+*'''Guides'''
+**'''Releases'''
+***[[ Releases Readme | Readme ]]
+*'''Guides'''
+**'''Demos'''
+***[[ Demos Iteration 9 K8S Localnet And Logging | Iteration 9 K8S Localnet And Logging ]]
+***[[ Demos Iteration 3 End To End Tx Poc | Iteration 3 End To End Tx Poc ]]
+*'''Persistence'''
+**'''Indexer'''
+***[[ Indexer Readme | Readme ]]
+*'''Persistence'''
+**[[ Persistence State Hash Protocol | State Hash Protocol ]]
+**[[ Persistence Readme | Readme ]]
+**[[ Persistence Savepoints Rollbacks | Savepoints Rollbacks ]]
+*'''Guides'''
+**'''Telemetry'''
+***[[ Telemetry Readme | Readme ]]
 *'''Logger'''
 **[[ Logger Readme | Readme ]]
-*'''Consensus'''
-**[[ Consensus State Sync Protocol | State Sync Protocol ]]
