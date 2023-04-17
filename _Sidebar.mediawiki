@@ -10,7 +10,6 @@
 **[[ Changelog Build | Build ]]
 **[[ Changelog Rpc | Rpc ]]
 **[[ Changelog P2P | P2P ]]
-**[[ Changelog Libp2P | Libp2P ]]
 **[[ Changelog Runtime | Runtime ]]
 **[[ Changelog Utility | Utility ]]
 **[[ Changelog Persistence | Persistence ]]
