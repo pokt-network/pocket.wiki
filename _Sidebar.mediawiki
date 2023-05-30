@@ -73,6 +73,7 @@
 *'''Utility'''
 **[[ Utility Readme | Readme ]]
 **[[ Utility Session Protocol | Session Protocol ]]
+**[[ Utility E2E Feature Path Template | E2E Feature Path Template ]]
 **[[ Utility Relay Protocol | Relay Protocol ]]
 *'''P2P'''
 **[[ P2P Readme | Readme ]]
