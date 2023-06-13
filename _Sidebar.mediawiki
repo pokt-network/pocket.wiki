@@ -1,48 +1,77 @@
 '''Contents'''
 *'''[[ Home | Home ]]'''
+*'''Persistence'''
+**[[ Persistence Savepoints Rollbacks | Savepoints Rollbacks ]]
+**[[ Persistence Readme | Readme ]]
+**[[ Persistence State Hash Protocol | State Hash Protocol ]]
 *'''Changelog'''
-**[[ Changelog Build | Build ]]
-**[[ Changelog Telemetry | Telemetry ]]
-**[[ Changelog Rpc | Rpc ]]
 **[[ Changelog Persistence | Persistence ]]
+**[[ Changelog Consensus | Consensus ]]
+**[[ Changelog Build | Build ]]
+**[[ Changelog Rpc | Rpc ]]
+**[[ Changelog Utility | Utility ]]
+**[[ Changelog P2P | P2P ]]
 **[[ Changelog Shared Modules | Shared Modules ]]
 **[[ Changelog Shared | Shared ]]
-**[[ Changelog Utility | Utility ]]
-**[[ Changelog Charts | Charts ]]
+**[[ Changelog Telemetry | Telemetry ]]
 **[[ Changelog Runtime | Runtime ]]
-**[[ Changelog P2P | P2P ]]
-**[[ Changelog Logger | Logger ]]
 **[[ Changelog State Machine | State Machine ]]
-**[[ Changelog Consensus | Consensus ]]
+**[[ Changelog Charts | Charts ]]
+**[[ Changelog Logger | Logger ]]
 **[[ Changelog E2E | E2E ]]
+*'''Persistence'''
+**'''Indexer'''
+***[[ Indexer Readme | Readme ]]
+*'''Consensus'''
+**[[ Consensus State Sync Protocol | State Sync Protocol ]]
 *'''Build'''
 **'''Config'''
 ***[[ Config Readme | Readme ]]
+*'''Rpc'''
+**[[ Rpc Readme | Readme ]]
+*'''Utility'''
+**[[ Utility E2E Feature Path Template | E2E Feature Path Template ]]
+**[[ Utility Relay Protocol | Relay Protocol ]]
+**[[ Utility Session Protocol | Session Protocol ]]
+**[[ Utility Readme | Readme ]]
+*'''P2P'''
+**[[ P2P Readme | Readme ]]
+*'''Shared'''
+**'''Modules'''
+***[[ Modules Readme | Readme ]]
+*'''Shared'''
+**[[ Shared Flows Readme | Flows Readme ]]
+**[[ Shared State Hash Protocol | State Hash Protocol ]]
+**[[ Shared Readme | Readme ]]
+*'''Shared'''
+**'''Crypto'''
+***[[ Crypto Readme | Readme ]]
+*'''Devlog'''
+**[[ Devlog 2023 06 05 | 2023 06 05 ]]
+**[[ Devlog 2023 03 21 | 2023 03 21 ]]
+**[[ Devlog 2023 02 21 | 2023 02 21 ]]
+**[[ Devlog 2023 02 07 | 2023 02 07 ]]
+**[[ Devlog 2023 04 04 | 2023 04 04 ]]
+**[[ Devlog 2023 01 24 | 2023 01 24 ]]
+**[[ Devlog 2023 03 09 | 2023 03 09 ]]
+**[[ Devlog 2023 04 19 | 2023 04 19 ]]
+**[[ Devlog Agenda | Agenda ]]
 *'''Guides'''
-**'''Telemetry'''
-***[[ Telemetry Readme | Readme ]]
+**'''Demos'''
+***[[ Demos Iteration 9 K8S Localnet And Logging | Iteration 9 K8S Localnet And Logging ]]
+***[[ Demos Iteration 3 End To End Tx Poc | Iteration 3 End To End Tx Poc ]]
+*'''Guides'''
+**'''Dependencies'''
+***[[ Dependencies Readme | Readme ]]
 *'''Guides'''
 **'''Roadmap'''
 ***[[ Roadmap Readme | Readme ]]
-*'''Devlog'''
-**[[ Devlog 2023 02 21 | 2023 02 21 ]]
-**[[ Devlog 2023 06 05 | 2023 06 05 ]]
-**[[ Devlog 2023 03 21 | 2023 03 21 ]]
-**[[ Devlog 2023 04 04 | 2023 04 04 ]]
-**[[ Devlog 2023 01 24 | 2023 01 24 ]]
-**[[ Devlog 2023 02 07 | 2023 02 07 ]]
-**[[ Devlog 2023 04 19 | 2023 04 19 ]]
-**[[ Devlog 2023 03 09 | 2023 03 09 ]]
-**[[ Devlog Agenda | Agenda ]]
-*'''Guides'''
-**'''Contributing'''
-***[[ Contributing Readme | Readme ]]
 *'''Guides'''
 **'''Learning'''
 ***[[ Learning Readme | Readme ]]
 *'''Guides'''
-**'''Dependencies'''
-***[[ Dependencies Readme | Readme ]]
+**'''Contributing'''
+***[[ Contributing Readme | Readme ]]
 *'''Guides'''
 **'''Releases'''
 ***[[ Releases Readme | Readme ]]
@@ -52,40 +81,11 @@
 ***[[ Development Readme | Readme ]]
 ***[[ Development Faq | Faq ]]
 *'''Guides'''
-**'''Demos'''
-***[[ Demos Iteration 3 End To End Tx Poc | Iteration 3 End To End Tx Poc ]]
-***[[ Demos Iteration 9 K8S Localnet And Logging | Iteration 9 K8S Localnet And Logging ]]
-*'''Rpc'''
-**[[ Rpc Readme | Readme ]]
-*'''Persistence'''
-**[[ Persistence State Hash Protocol | State Hash Protocol ]]
-**[[ Persistence Readme | Readme ]]
-**[[ Persistence Savepoints Rollbacks | Savepoints Rollbacks ]]
-*'''Persistence'''
-**'''Indexer'''
-***[[ Indexer Readme | Readme ]]
-*'''Shared'''
-**'''Modules'''
-***[[ Modules Readme | Readme ]]
-*'''Shared'''
-**[[ Shared State Hash Protocol | State Hash Protocol ]]
-**[[ Shared Flows Readme | Flows Readme ]]
-**[[ Shared Readme | Readme ]]
-*'''Shared'''
-**'''Crypto'''
-***[[ Crypto Readme | Readme ]]
-*'''Utility'''
-**[[ Utility Readme | Readme ]]
-**[[ Utility Session Protocol | Session Protocol ]]
-**[[ Utility Relay Protocol | Relay Protocol ]]
-**[[ Utility E2E Feature Path Template | E2E Feature Path Template ]]
+**'''Telemetry'''
+***[[ Telemetry Readme | Readme ]]
 *'''Runtime'''
 **[[ Runtime Readme | Readme ]]
-*'''P2P'''
-**[[ P2P Readme | Readme ]]
-*'''Logger'''
-**[[ Logger Readme | Readme ]]
 *'''State_Machine'''
 **[[ State_Machine Readme | Readme ]]
-*'''Consensus'''
-**[[ Consensus State Sync Protocol | State Sync Protocol ]]
+*'''Logger'''
+**[[ Logger Readme | Readme ]]
