@@ -55,7 +55,6 @@
 **[[ Devlog 2023 04 19 | 2023 04 19 ]]
 **[[ Devlog 2023 02 07 | 2023 02 07 ]]
 **[[ Devlog 2023 06 19 | 2023 06 19 ]]
-**[[ Devlog Agenda | Agenda ]]
 *'''Guides'''
 **'''Contributing'''
 ***[[ Contributing Readme | Readme ]]
