@@ -56,7 +56,7 @@ which protoc-go-inject-tag && echo "protoc-go-inject-tag Installed"
 # protoc-go-inject-tag Installed
 
 go version
-# go version go1.18.1 darwin/arm64
+# go version go1.20.5 darwin/arm64
 
 mockgen --version
 # v1.6.0
@@ -86,9 +86,7 @@ Optionally activate changelog pre-commit hook
 cp .githooks/pre-commit .git/hooks/pre-commit
 chmod +x .git/hooks/pre-commit
 ```
-
-_Please note that the Github workflow will still prevent this from merging
-unless the CHANGELOG is updated._
+_**NOTE**: The pre-commit changelog verification has been disabled during the developement of V1 as of 2023-05-16 to unblock development velocity; see more details [here](https://github.com/pokt-network/pocket/assets/1892194/394fdb09-e388-44aa-820d-e9d5a23578cf). This check is no longer done in the CI and is not recommended for local development either currently._
 
 ### Pocket Network CLI
 
