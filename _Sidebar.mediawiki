@@ -21,6 +21,7 @@
 **[[ Utility Relay Protocol | Relay Protocol ]]
 **[[ Utility Session Protocol | Session Protocol ]]
 **[[ Utility Readme | Readme ]]
+**[[ Utility Trustless Relay | Trustless Relay ]]
 **[[ Utility E2E Feature Path Template | E2E Feature Path Template ]]
 *'''P2P'''
 **[[ P2P Readme | Readme ]]
